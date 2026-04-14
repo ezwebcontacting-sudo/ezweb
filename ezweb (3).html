@@ -1,0 +1,2196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EZ Web — Professional Websites for Small Businesses in Singapore</title>
+<meta name="description" content="EZ Web builds professional, mobile-ready websites for small businesses in Singapore. Starting from SGD $499. Free consultation. SEO included. Delivered in as little as 1–2 days.">
+<meta name="keywords" content="website design Singapore, small business website Singapore, affordable web design Singapore, SEO Singapore, professional website Singapore, salon website Singapore, cheap website Singapore">
+<meta name="author" content="EZ Web">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ezweb.sg/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ezweb.sg/">
+<meta property="og:title" content="EZ Web — Professional Websites for Small Businesses in Singapore">
+<meta property="og:description" content="Get your business online fast. Professional websites from SGD $499. SEO, mobile-ready, delivered in as little as 1–2 days. Book a free consultation today.">
+<meta property="og:image" content="https://ezweb.sg/og-image.jpg">
+<meta property="og:locale" content="en_SG">
+<meta property="og:site_name" content="EZ Web">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EZ Web — Professional Websites for Small Businesses in Singapore">
+<meta name="twitter:description" content="Get your business online fast. Professional websites from SGD $499. Free consultation. SEO included.">
+<meta name="twitter:image" content="https://ezweb.sg/og-image.jpg">
+<meta name="geo.region" content="SG">
+<meta name="geo.placename" content="Singapore">
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(function(p) { p.classList.remove('active'); });
+  var page = document.getElementById('page-' + id);
+  if (page) {
+    page.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "EZ Web",
+  "description": "EZ Web builds professional, mobile-ready websites for small businesses in Singapore. Services include website design, SEO optimisation, domain and security setup.",
+  "url": "https://ezweb.sg",
+  "telephone": "+6592715055",
+  "email": "ezweb.contacting@gmail.com",
+  "address": { "@type": "PostalAddress", "addressCountry": "SG", "addressLocality": "Singapore" },
+  "areaServed": "Singapore",
+  "currenciesAccepted": "SGD",
+  "priceRange": "SGD $499 – $1,999",
+  "serviceType": ["Web Design", "SEO Optimisation", "Domain Registration", "Website Security"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Website Packages",
+    "itemListElement": [
+      { "@type": "Offer", "name": "Starter — Get Online", "price": "499", "priceCurrency": "SGD", "description": "1-page landing site, SEO setup, mobile responsive, delivered in 1–2 days." },
+      { "@type": "Offer", "name": "Advanced — Look Professional", "price": "999", "priceCurrency": "SGD", "description": "Up to 5 pages, photo gallery, booking integration, Google Business Profile." },
+      { "@type": "Offer", "name": "Max — Grow Your Business", "price": "1999", "priceCurrency": "SGD", "description": "Up to 10 pages, full SEO, blog, WhatsApp widget, Google Analytics, 1 month support." }
+    ]
+  }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --white: #fafaf8;
+  --off: #f4f2ee;
+  --ink: #1a1814;
+  --ink-light: #5a5650;
+  --ink-muted: #9a9590;
+  --rose: #c8a4a0;
+  --rose-light: #ecddd9;
+  --teal: #4a7a7a;
+  --teal-light: #e0eeee;
+  --gold: #b8965a;
+  --border: #e8e4de;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  background: var(--white);
+  color: var(--ink);
+  font-size: 13.5px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 60px;
+  height: 68px;
+  background: rgba(250,250,248,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.nav-logo {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex; gap: 40px; list-style: none;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-light);
+  text-decoration: none;
+  transition: color 0.2s;
+  cursor: pointer;
+}
+.nav-links a:hover { color: var(--ink); }
+
+.nav-right { display: flex; gap: 12px; align-items: center; }
+
+.btn-ghost {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-light);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: color 0.2s;
+}
+.btn-ghost:hover { color: var(--ink); }
+
+.btn-outline {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: none;
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  padding: 9px 20px;
+  transition: all 0.25s;
+}
+.btn-outline:hover { background: var(--ink); color: var(--white); }
+
+.btn-solid {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  padding: 14px 32px;
+  transition: all 0.25s;
+  display: inline-block;
+  text-decoration: none;
+}
+.btn-solid:hover { background: var(--teal); border-color: var(--teal); }
+
+/* ── PAGES ── */
+.page { display: none; min-height: 100vh; }
+.page.active { display: block; }
+
+/* ── HOME ── */
+.hero {
+  min-height: 100vh;
+  padding-top: 68px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-left {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 100px 80px 100px 80px;
+  position: relative; z-index: 2;
+}
+
+.hero-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 28px;
+  font-weight: 400;
+}
+
+.hero-headline {
+  font-family: var(--serif);
+  font-size: 56px;
+  font-weight: 300;
+  line-height: 1.12;
+  color: var(--ink);
+  margin-bottom: 20px;
+  letter-spacing: -0.01em;
+}
+
+.hero-headline em {
+  font-style: italic;
+  color: var(--teal);
+}
+
+.hero-sub {
+  font-size: 13px;
+  color: var(--ink-light);
+  max-width: 380px;
+  margin-bottom: 48px;
+  line-height: 1.75;
+  font-weight: 300;
+}
+
+.hero-cta-row { display: flex; gap: 16px; align-items: center; }
+
+.hero-note {
+  font-size: 11px;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.hero-right {
+  position: relative;
+  background: #f0ede8;
+  overflow: hidden;
+}
+
+/* Background subtle grid */
+.hero-right::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(26,24,20,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26,24,20,0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  z-index: 0;
+}
+
+/* Scene container */
+.hero-scene {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1;
+}
+
+/* Browser mockup (centre piece) */
+.mock-browser {
+  position: relative;
+  width: 320px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow:
+    0 2px 4px rgba(26,24,20,0.04),
+    0 8px 32px rgba(26,24,20,0.08),
+    0 32px 80px rgba(26,24,20,0.06);
+  animation: browserFloat 7s ease-in-out infinite;
+  overflow: hidden;
+}
+
+@keyframes browserFloat {
+  0%,100% { transform: translateY(0px) rotate(-1deg); }
+  50%      { transform: translateY(-12px) rotate(-1deg); }
+}
+
+.browser-bar {
+  height: 32px;
+  background: var(--off);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center;
+  padding: 0 12px; gap: 6px;
+}
+.browser-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  flex-shrink: 0;
+}
+.browser-dot:nth-child(1) { background: #f4b5b5; }
+.browser-dot:nth-child(2) { background: #f4d9a8; }
+.browser-dot:nth-child(3) { background: #b5e0c4; }
+.browser-url {
+  flex: 1;
+  height: 16px;
+  background: var(--border);
+  border-radius: 4px;
+  margin-left: 8px;
+  position: relative;
+  overflow: hidden;
+}
+.browser-url::after {
+  content: 'yourbusiness.com';
+  position: absolute; inset: 0;
+  display: flex; align-items: center;
+  padding: 0 8px;
+  font-size: 9px;
+  color: var(--ink-muted);
+  font-family: var(--sans);
+  letter-spacing: 0.03em;
+}
+
+/* Website content inside browser */
+.mock-nav {
+  height: 28px;
+  background: var(--ink);
+  display: flex; align-items: center;
+  padding: 0 14px; gap: 12px;
+}
+.mock-nav-dot { width: 22px; height: 4px; background: rgba(255,255,255,0.9); border-radius: 2px; }
+.mock-nav-links { display: flex; gap: 8px; margin-left: auto; }
+.mock-nav-link { width: 28px; height: 3px; background: rgba(255,255,255,0.35); border-radius: 2px; }
+
+.mock-hero-band {
+  background: var(--off);
+  padding: 20px 16px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.mock-hero-eyebrow { width: 60px; height: 3px; background: var(--teal); border-radius: 2px; margin-bottom: 8px; }
+.mock-hero-h1 { width: 85%; height: 6px; background: rgba(26,24,20,0.18); border-radius: 2px; margin-bottom: 5px; }
+.mock-hero-h2 { width: 65%; height: 6px; background: rgba(26,24,20,0.18); border-radius: 2px; margin-bottom: 12px; }
+.mock-hero-sub { width: 90%; height: 3px; background: rgba(26,24,20,0.09); border-radius: 2px; margin-bottom: 4px; }
+.mock-hero-sub2 { width: 75%; height: 3px; background: rgba(26,24,20,0.09); border-radius: 2px; margin-bottom: 14px; }
+.mock-cta-btn { width: 90px; height: 20px; background: var(--ink); border-radius: 2px; }
+
+.mock-cards-row {
+  display: flex; gap: 8px; padding: 14px 16px;
+}
+.mock-card-sm {
+  flex: 1; padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--white);
+}
+.mock-card-sm .l1 { height: 3px; background: var(--teal); border-radius: 2px; margin-bottom: 6px; width: 60%; }
+.mock-card-sm .l2 { height: 3px; background: rgba(26,24,20,0.1); border-radius: 2px; margin-bottom: 4px; width: 100%; }
+.mock-card-sm .l3 { height: 3px; background: rgba(26,24,20,0.07); border-radius: 2px; width: 80%; }
+
+/* ── Floating cards ── */
+.float-card {
+  position: absolute;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(26,24,20,0.09);
+  padding: 14px 16px;
+  white-space: nowrap;
+}
+
+/* SEO card — top left */
+.fc-seo {
+  top: 14%;
+  left: -10px;
+  animation: fcFloat1 6s ease-in-out infinite;
+}
+@keyframes fcFloat1 {
+  0%,100% { transform: translateY(0) rotate(2deg); }
+  50%      { transform: translateY(-10px) rotate(2deg); }
+}
+.fc-seo-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 5px;
+}
+.fc-seo-bar-wrap {
+  width: 100px; height: 4px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+.fc-seo-bar {
+  height: 100%;
+  border-radius: 2px;
+  background: var(--teal);
+  animation: seoGrow 3s ease-out infinite;
+}
+@keyframes seoGrow {
+  0%   { width: 20%; }
+  60%  { width: 82%; }
+  100% { width: 82%; }
+}
+.fc-seo-val {
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--ink);
+}
+.fc-seo-sub {
+  font-size: 9px;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+/* Visitors card — top right */
+.fc-visitors {
+  top: 12%;
+  right: -8px;
+  animation: fcFloat2 8s ease-in-out infinite;
+}
+@keyframes fcFloat2 {
+  0%,100% { transform: translateY(0) rotate(-2deg); }
+  50%      { transform: translateY(-14px) rotate(-2deg); }
+}
+.fc-vis-label {
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+.fc-vis-num {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--ink);
+  line-height: 1;
+}
+.fc-vis-trend {
+  font-size: 9px;
+  color: #4a7a4a;
+  margin-top: 3px;
+  letter-spacing: 0.04em;
+}
+/* Mini sparkline */
+.fc-sparkline {
+  display: flex; align-items: flex-end; gap: 2px;
+  margin-top: 6px; height: 20px;
+}
+.sp-bar {
+  width: 4px; background: var(--rose); border-radius: 1px;
+  animation: spPulse 2s ease-in-out infinite;
+}
+.sp-bar:nth-child(1) { height: 6px; animation-delay: 0s; }
+.sp-bar:nth-child(2) { height: 10px; animation-delay: 0.1s; }
+.sp-bar:nth-child(3) { height: 8px; animation-delay: 0.2s; }
+.sp-bar:nth-child(4) { height: 14px; animation-delay: 0.3s; }
+.sp-bar:nth-child(5) { height: 12px; animation-delay: 0.4s; }
+.sp-bar:nth-child(6) { height: 17px; animation-delay: 0.5s; }
+.sp-bar:nth-child(7) { height: 20px; animation-delay: 0.6s; }
+@keyframes spPulse {
+  0%,100% { opacity: 1; }
+  50%      { opacity: 0.55; }
+}
+
+/* Mobile ready pill — bottom left */
+.fc-mobile {
+  bottom: 20%;
+  left: 0;
+  animation: fcFloat3 9s ease-in-out infinite 1s;
+}
+@keyframes fcFloat3 {
+  0%,100% { transform: translateY(0) rotate(1.5deg); }
+  50%      { transform: translateY(-8px) rotate(1.5deg); }
+}
+.fc-mobile-inner {
+  display: flex; align-items: center; gap: 10px;
+}
+.fc-mobile-icon {
+  width: 22px; height: 34px;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  position: relative;
+  flex-shrink: 0;
+}
+.fc-mobile-icon::after {
+  content: '';
+  position: absolute;
+  bottom: 4px; left: 50%; transform: translateX(-50%);
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  border: 1px solid var(--ink-muted);
+}
+.fc-mobile-icon::before {
+  content: '';
+  position: absolute;
+  top: 5px; left: 3px; right: 3px;
+  height: 14px;
+  background: var(--teal-light);
+  border-radius: 1px;
+}
+.fc-mobile-text .t1 {
+  font-size: 10px; font-weight: 500;
+  color: var(--ink);
+  letter-spacing: 0.04em;
+}
+.fc-mobile-text .t2 {
+  font-size: 9px; color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+/* Done badge — bottom right */
+.fc-done {
+  bottom: 18%;
+  right: -5px;
+  animation: fcFloat4 7s ease-in-out infinite 2s;
+}
+@keyframes fcFloat4 {
+  0%,100% { transform: translateY(0) rotate(-1deg); }
+  50%      { transform: translateY(-11px) rotate(-1deg); }
+}
+.fc-done-inner { display: flex; align-items: center; gap: 10px; }
+.fc-check {
+  width: 24px; height: 24px;
+  background: var(--ink);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  color: var(--white);
+  font-size: 12px;
+}
+.fc-done-text .t1 { font-size: 10px; font-weight: 500; color: var(--ink); }
+.fc-done-text .t2 { font-size: 9px; color: var(--ink-muted); margin-top: 2px; }
+
+/* Cursor blink */
+.cursor-trail {
+  position: absolute;
+  bottom: 42%; left: 38%;
+  animation: cursorMove 4s ease-in-out infinite;
+  z-index: 5; pointer-events: none;
+}
+@keyframes cursorMove {
+  0%   { transform: translate(0,0); opacity: 0; }
+  20%  { opacity: 1; }
+  50%  { transform: translate(30px, -20px); opacity: 1; }
+  80%  { opacity: 0.8; }
+  100% { transform: translate(60px, 10px); opacity: 0; }
+}
+.cursor-svg { width: 18px; height: 18px; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15)); }
+
+/* Stats strip */
+.stats-strip {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  padding: 40px 80px;
+  gap: 0;
+}
+.stat-item {
+  flex: 1;
+  border-right: 1px solid var(--border);
+  padding: 0 48px;
+}
+.stat-item:first-child { padding-left: 0; }
+.stat-item:last-child { border-right: none; }
+
+.stat-num {
+  font-family: var(--serif);
+  font-size: 36px;
+  font-weight: 300;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+.stat-label {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+/* Section styles */
+section { padding: 100px 80px; }
+.section-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+.section-title {
+  font-family: var(--serif);
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 1.2;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.section-title em { font-style: italic; color: var(--teal); }
+
+/* WHY US */
+.why-section { background: var(--white); }
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 80px;
+  align-items: start;
+  margin-top: 60px;
+}
+.why-left { position: sticky; top: 100px; }
+.why-desc {
+  font-size: 13px;
+  color: var(--ink-light);
+  line-height: 1.8;
+  margin-top: 24px;
+  max-width: 300px;
+  font-weight: 300;
+}
+
+.features-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+.feature-card {
+  background: var(--white);
+  padding: 40px 36px;
+  transition: background 0.25s;
+  position: relative;
+  overflow: hidden;
+}
+.feature-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--teal);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+.feature-card:hover::before { transform: scaleX(1); }
+.feature-card:hover { background: var(--off); }
+
+.feature-icon {
+  font-size: 20px;
+  margin-bottom: 20px;
+  display: block;
+}
+.feature-title {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.feature-text {
+  font-size: 12.5px;
+  color: var(--ink-light);
+  line-height: 1.75;
+  font-weight: 300;
+}
+
+/* SERVICES PREVIEW (home) */
+.plans-preview { background: var(--off); }
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  margin-top: 60px;
+}
+.plan-card {
+  background: var(--white);
+  padding: 48px 40px;
+  position: relative;
+  transition: all 0.25s;
+}
+.plan-card.featured { background: var(--ink); }
+.plan-card:hover:not(.featured) { background: var(--off); }
+
+.plan-tier {
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+.plan-card.featured .plan-tier { color: var(--rose); }
+
+.plan-name {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.plan-card.featured .plan-name { color: var(--white); }
+
+.plan-tagline {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 32px;
+  font-style: italic;
+  font-family: var(--serif);
+}
+.plan-card.featured .plan-tagline { color: rgba(255,255,255,0.55); }
+
+.plan-price {
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+}
+.plan-card.featured .plan-price { border-color: rgba(255,255,255,0.12); }
+
+.price-main {
+  font-family: var(--serif);
+  font-size: 40px;
+  font-weight: 300;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+.plan-card.featured .price-main { color: var(--white); }
+
+.price-currency {
+  font-size: 16px;
+  vertical-align: top;
+  padding-top: 10px;
+  display: inline-block;
+}
+.price-suffix {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-top: 6px;
+}
+.plan-card.featured .price-suffix { color: rgba(255,255,255,0.45); }
+
+.plan-features {
+  list-style: none;
+  margin-bottom: 36px;
+}
+.plan-features li {
+  font-size: 12.5px;
+  color: var(--ink-light);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+}
+.plan-card.featured .plan-features li { color: rgba(255,255,255,0.7); border-color: rgba(255,255,255,0.1); }
+.plan-features li::before { content: '—'; color: var(--teal); font-size: 11px; margin-top: 2px; flex-shrink: 0; }
+.plan-card.featured .plan-features li::before { color: var(--rose); }
+
+.plan-cta {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: none;
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  padding: 12px 24px;
+  transition: all 0.25s;
+  width: 100%;
+}
+.plan-cta:hover { background: var(--ink); color: var(--white); }
+.plan-card.featured .plan-cta { color: var(--white); border-color: rgba(255,255,255,0.4); }
+.plan-card.featured .plan-cta:hover { background: var(--teal); border-color: var(--teal); }
+
+/* CTA BAND */
+.cta-band {
+  background: var(--ink);
+  color: var(--white);
+  text-align: center;
+  padding: 100px 80px;
+}
+.cta-band .section-title { color: var(--white); }
+.cta-band .section-title em { color: var(--rose); }
+.cta-band p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.55);
+  margin: 20px auto 40px;
+  max-width: 460px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+.cta-band .btn-solid {
+  background: none;
+  border-color: rgba(255,255,255,0.35);
+  color: var(--white);
+}
+.cta-band .btn-solid:hover { background: var(--rose); border-color: var(--rose); }
+
+/* FOOTER */
+footer {
+  padding: 80px;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+}
+.footer-brand-name {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+.footer-desc {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  line-height: 1.75;
+  max-width: 260px;
+  font-weight: 300;
+}
+.footer-col-title {
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 10px; }
+.footer-links a {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+  cursor: pointer;
+}
+.footer-links a:hover { color: var(--ink); }
+
+.footer-bottom {
+  padding: 24px 80px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-copy {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}
+
+/* ── SERVICES PAGE ── */
+.page-hero {
+  padding-top: 148px;
+  padding-bottom: 80px;
+  padding-left: 80px;
+  padding-right: 80px;
+  border-bottom: 1px solid var(--border);
+}
+.page-hero .section-eyebrow { margin-bottom: 20px; }
+
+.services-full {
+  padding: 80px;
+}
+
+.plans-detailed {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+
+/* Each plan is now a full-width vertical block */
+.plan-row {
+  background: var(--white);
+  padding: 64px 72px;
+  transition: background 0.25s;
+}
+.plan-row:hover { background: var(--off); }
+.plan-row.highlight { background: var(--ink); }
+.plan-row.highlight:hover { background: #252220; }
+
+/* Top strip: meta info + price + CTA in one row */
+.plan-row-top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 40px;
+  align-items: flex-end;
+  padding-bottom: 36px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid var(--border);
+}
+.plan-row.highlight .plan-row-top { border-color: rgba(255,255,255,0.1); }
+
+.plan-row-left .plan-tier { margin-bottom: 6px; }
+.plan-row-left .plan-name { font-size: 30px; }
+.plan-row-left .plan-tagline { margin-bottom: 20px; }
+.plan-row-left .plan-price { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+.plan-row.highlight .plan-tier { color: var(--rose); }
+.plan-row.highlight .plan-name { color: var(--white); }
+.plan-row.highlight .plan-tagline { color: rgba(255,255,255,0.45); }
+.plan-row.highlight .price-main { color: var(--white); }
+.plan-row.highlight .price-suffix { color: rgba(255,255,255,0.4); }
+
+.plan-row-right { text-align: right; flex-shrink: 0; }
+.deliver-tag {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+.plan-row.highlight .deliver-tag { color: rgba(255,255,255,0.4); }
+.deliver-time {
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--ink);
+  margin-bottom: 20px;
+}
+.plan-row.highlight .deliver-time { color: rgba(255,255,255,0.8); }
+
+/* Feature grid: 3 columns of clean items */
+.plan-row-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 40px;
+}
+.plan-row-features ul { list-style: none; }
+.plan-row-features ul li {
+  font-size: 12.5px;
+  color: var(--ink-light);
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.5;
+}
+.plan-row-features ul li:last-child { border-bottom: none; }
+.plan-row-features ul li::before {
+  content: '✓';
+  color: var(--teal);
+  font-size: 11px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  font-weight: 500;
+}
+.plan-row.highlight .plan-row-features ul li {
+  color: rgba(255,255,255,0.65);
+  border-color: rgba(255,255,255,0.08);
+}
+.plan-row.highlight .plan-row-features ul li::before { color: var(--rose); }
+
+/* ── ABOUT PAGE ── */
+.about-hero {
+  padding-top: 148px;
+  padding-bottom: 0;
+  padding-left: 80px;
+  padding-right: 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  min-height: 60vh;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 80px;
+}
+.about-body {
+  padding: 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.about-value {
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+}
+.about-value-title {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+.about-value-text {
+  font-size: 12.5px;
+  color: var(--ink-light);
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+/* ── BOOK CONSULTATION PAGE ── */
+.book-page {
+  padding-top: 68px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  align-items: start;
+}
+.book-left {
+  background: var(--ink);
+  min-height: calc(100vh - 68px);
+  position: sticky;
+  top: 68px;
+  height: calc(100vh - 68px);
+  overflow: hidden;
+  padding: 64px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0;
+}
+.book-left .section-eyebrow { color: var(--rose); margin-bottom: 16px; }
+.book-left .section-title { color: var(--white); font-size: 38px; }
+.book-left p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 20px;
+  line-height: 1.85;
+  font-weight: 300;
+  max-width: 340px;
+}
+.book-contact-info {
+  margin-top: auto;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.book-contact-info p {
+  margin: 0 0 14px;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35) !important;
+  font-family: var(--sans);
+}
+.book-contact-info a {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.2s;
+}
+.book-contact-info a:hover { color: var(--white); }
+
+.book-right {
+  padding: 80px 72px;
+  background: var(--white);
+}
+
+/* FORM STYLES */
+.form-section-title {
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+  font-weight: 500;
+  margin: 40px 0 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.form-section-title:first-child { margin-top: 0; }
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.form-group.full { grid-column: 1 / -1; }
+
+label {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-light);
+  font-weight: 400;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="url"],
+select,
+textarea {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--off);
+  border: 1px solid var(--border);
+  padding: 13px 16px;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 0;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--teal);
+  background: var(--white);
+}
+textarea { resize: vertical; min-height: 100px; }
+
+.checkbox-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--ink-light);
+  cursor: pointer;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  transition: all 0.2s;
+}
+.checkbox-label:hover { border-color: var(--teal); background: var(--teal-light); }
+.checkbox-label input[type="checkbox"] {
+  width: 14px; height: 14px; flex-shrink: 0;
+  accent-color: var(--teal);
+}
+
+.form-submit {
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+.submit-btn {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  padding: 16px 40px;
+  transition: all 0.25s;
+  width: 100%;
+}
+.submit-btn:hover { background: var(--teal); border-color: var(--teal); }
+
+.success-msg {
+  display: none;
+  text-align: center;
+  padding: 60px 40px;
+}
+.success-msg.show { display: block; }
+.success-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.success-msg h3 {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 300;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+.success-msg p {
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.7;
+}
+
+/* ── LOGIN PAGE ── */
+.login-page {
+  min-height: 100vh;
+  padding-top: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--off);
+}
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 60px 48px;
+}
+.login-logo {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--ink);
+  text-align: center;
+  margin-bottom: 40px;
+}
+.login-title {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 300;
+  color: var(--ink);
+  margin-bottom: 8px;
+  text-align: center;
+}
+.login-sub {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  text-align: center;
+  margin-bottom: 36px;
+  font-weight: 300;
+}
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+.login-divider::before, .login-divider::after {
+  content: ''; flex: 1; height: 1px; background: var(--border);
+}
+.login-divider span { font-size: 11px; color: var(--ink-muted); letter-spacing: 0.06em; }
+.forgot-link {
+  text-align: right;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+.forgot-link a {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+.forgot-link a:hover { color: var(--teal); }
+.login-register {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+.login-register a {
+  color: var(--teal);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* ── CONTACT ── */
+.contact-page { padding-top: 68px; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+.contact-left {
+  padding: 100px 80px;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.contact-right {
+  padding: 100px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.contact-item {
+  margin-bottom: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border);
+}
+.contact-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.contact-item-label {
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 10px;
+}
+.contact-item-value {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--ink);
+}
+.contact-item-value a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.contact-item-value a:hover { color: var(--teal); }
+
+/* Animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate { animation: fadeUp 0.7s ease forwards; opacity: 0; }
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.25s; }
+.delay-3 { animation-delay: 0.4s; }
+.delay-4 { animation-delay: 0.55s; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  nav { padding: 0 24px; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  section { padding: 60px 24px; }
+  .stats-strip { padding: 32px 24px; flex-wrap: wrap; gap: 20px; }
+  .stat-item { padding: 0 20px; flex: 0 0 40%; }
+  .plans-grid { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .features-list { grid-template-columns: 1fr; }
+  .book-page { grid-template-columns: 1fr; }
+  .book-left { position: static; height: auto; min-height: 0; padding: 60px 24px; }
+  .book-right { padding: 60px 24px; }
+  .plan-row { padding: 40px 24px; }
+  .plan-row-top { grid-template-columns: 1fr; gap: 24px; }
+  .plan-row-right { text-align: left; }
+  .plan-row-features { grid-template-columns: 1fr; gap: 0; }
+  footer { grid-template-columns: 1fr 1fr; padding: 60px 24px; gap: 40px; }
+  .footer-bottom { padding: 20px 24px; flex-direction: column; gap: 8px; text-align: center; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-left { padding: 100px 24px 60px; }
+  .contact-right { padding: 40px 24px 60px; }
+  .form-row { grid-template-columns: 1fr; }
+  .hero-left { padding: 80px 24px 60px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" onclick="showPage('home')">EZ Web.</a>
+  <ul class="nav-links">
+    <li><a onclick="showPage('home')">Home</a></li>
+    <li><a onclick="showPage('services')">Services</a></li>
+    <li><a onclick="showPage('about')">About</a></li>
+    <li><a onclick="showPage('contact')">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="btn-ghost" onclick="showPage('login')">Login</button>
+    <button class="btn-outline" onclick="showPage('book')">Book Consultation</button>
+  </div>
+</nav>
+
+<!-- ══════════════════ HOME ══════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-eyebrow animate delay-1">Singapore's Website Partner for Growing Businesses</div>
+      <h1 class="hero-headline animate delay-2">Attract More Clients By Building a Site with Us — <em>Today.</em></h1>
+      <p class="hero-sub animate delay-3">Professional, fast, and built to convert. We craft beautiful websites that get your business found — without the technical headache.</p>
+      <div class="hero-cta-row animate delay-4">
+        <button class="btn-solid" onclick="showPage('book')">Book a Free Consultation</button>
+        <span class="hero-note">No commitment required</span>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-scene">
+
+        <!-- Floating cursor -->
+        <div class="cursor-trail">
+          <svg class="cursor-svg" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 2L15 9L9.5 10.5L7 16L3 2Z" fill="#1a1814" stroke="white" stroke-width="1"/>
+          </svg>
+        </div>
+
+        <!-- SEO Score card -->
+        <div class="float-card fc-seo">
+          <div class="fc-seo-label">Google Score</div>
+          <div class="fc-seo-bar-wrap"><div class="fc-seo-bar"></div></div>
+          <div class="fc-seo-val">82<span style="font-size:11px;color:var(--ink-muted);font-family:var(--sans)">/100</span></div>
+          <div class="fc-seo-sub">SEO Performance</div>
+        </div>
+
+        <!-- Visitors card -->
+        <div class="float-card fc-visitors">
+          <div class="fc-vis-label">This Month</div>
+          <div class="fc-vis-num">2,841</div>
+          <div class="fc-vis-trend">↑ 34% vs last month</div>
+          <div class="fc-sparkline">
+            <div class="sp-bar"></div>
+            <div class="sp-bar"></div>
+            <div class="sp-bar"></div>
+            <div class="sp-bar"></div>
+            <div class="sp-bar"></div>
+            <div class="sp-bar"></div>
+            <div class="sp-bar"></div>
+          </div>
+        </div>
+
+        <!-- Browser mockup (main centrepiece) -->
+        <div class="mock-browser">
+          <div class="browser-bar">
+            <div class="browser-dot"></div>
+            <div class="browser-dot"></div>
+            <div class="browser-dot"></div>
+            <div class="browser-url"></div>
+          </div>
+          <div class="mock-nav">
+            <div class="mock-nav-dot"></div>
+            <div class="mock-nav-links">
+              <div class="mock-nav-link"></div>
+              <div class="mock-nav-link"></div>
+              <div class="mock-nav-link"></div>
+            </div>
+          </div>
+          <div class="mock-hero-band">
+            <div class="mock-hero-eyebrow"></div>
+            <div class="mock-hero-h1"></div>
+            <div class="mock-hero-h2"></div>
+            <div class="mock-hero-sub"></div>
+            <div class="mock-hero-sub2"></div>
+            <div class="mock-cta-btn"></div>
+          </div>
+          <div class="mock-cards-row">
+            <div class="mock-card-sm"><div class="l1"></div><div class="l2"></div><div class="l3"></div></div>
+            <div class="mock-card-sm"><div class="l1"></div><div class="l2"></div><div class="l3"></div></div>
+            <div class="mock-card-sm"><div class="l1"></div><div class="l2"></div><div class="l3"></div></div>
+          </div>
+        </div>
+
+        <!-- Mobile ready card -->
+        <div class="float-card fc-mobile">
+          <div class="fc-mobile-inner">
+            <div class="fc-mobile-icon"></div>
+            <div class="fc-mobile-text">
+              <div class="t1">Mobile Ready</div>
+              <div class="t2">Works on all devices</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Site live badge -->
+        <div class="float-card fc-done">
+          <div class="fc-done-inner">
+            <div class="fc-check">✓</div>
+            <div class="fc-done-text">
+              <div class="t1">Site is Live</div>
+              <div class="t2">Delivered in 2 days</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-strip">
+    <div class="stat-item">
+      <span class="stat-num">3</span>
+      <span class="stat-label">Days — fastest delivery</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">100%</span>
+      <span class="stat-label">Mobile responsive</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">SGD 499</span>
+      <span class="stat-label">Starting price</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">Free</span>
+      <span class="stat-label">Initial consultation</span>
+    </div>
+  </div>
+
+  <!-- WHY US -->
+  <section class="why-section">
+    <div class="why-grid">
+      <div class="why-left">
+        <div class="section-eyebrow">Why choose EZ Web</div>
+        <h2 class="section-title">Everything your business <em>needs</em> online.</h2>
+        <p class="why-desc">We're not just designers — we're growth partners. Every site we build is optimised to attract customers and convert visitors into clients.</p>
+      </div>
+      <div class="features-list">
+        <div class="feature-card">
+          <span class="feature-icon">⚡</span>
+          <div class="feature-title">Fully Customised</div>
+          <p class="feature-text">No templates. No cookie-cutter designs. Every site is built to reflect your brand's identity — colours, tone, and personality.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🔒</span>
+          <div class="feature-title">Security Included</div>
+          <p class="feature-text">SSL certificates, secure hosting, and domain protection come standard. Your customers can trust your site from day one.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🔍</span>
+          <div class="feature-title">SEO Optimised</div>
+          <p class="feature-text">Built with search engines in mind — proper metadata, fast load times, and keyword strategy so you get found on Google.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">📱</span>
+          <div class="feature-title">Works on Every Device</div>
+          <p class="feature-text">Phones, tablets, laptops — your site looks perfect everywhere. Mobile-first design is non-negotiable for us.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🚀</span>
+          <div class="feature-title">Fast Delivery</div>
+          <p class="feature-text">A simple site live in as little as 1–2 days. We know time is money — we don't keep you waiting.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🤝</span>
+          <div class="feature-title">Ongoing Support</div>
+          <p class="feature-text">Post-launch support, revisions, and maintenance plans available. We're here long after your site goes live.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS PREVIEW -->
+  <section class="plans-preview">
+    <div class="section-eyebrow">Our Plans</div>
+    <h2 class="section-title">Simple pricing. <em>Serious results.</em></h2>
+    <div class="plans-grid">
+      <!-- Starter -->
+      <div class="plan-card">
+        <div class="plan-tier">Starter</div>
+        <div class="plan-name">Get Online</div>
+        <div class="plan-tagline">Perfect for salons & small businesses</div>
+        <div class="plan-price">
+          <span class="price-main"><span class="price-currency">SGD</span> 499</span>
+          <div class="price-suffix">+ Annual hosting SGD $29.99–$49.99</div>
+        </div>
+        <ul class="plan-features">
+          <li>1-page landing site</li>
+          <li>Brand colours & logo</li>
+          <li>Contact form + phone</li>
+          <li>Google Maps embed</li>
+          <li>Basic SEO setup</li>
+          <li>Delivered in 1–2 days</li>
+        </ul>
+        <button class="plan-cta" onclick="showPage('book')">Get Started</button>
+      </div>
+      <!-- Advanced -->
+      <div class="plan-card featured">
+        <div class="plan-tier">Advanced — Most Popular</div>
+        <div class="plan-name">Look Professional</div>
+        <div class="plan-tagline">For those ready to attract more clients</div>
+        <div class="plan-price">
+          <span class="price-main"><span class="price-currency">SGD</span> 999</span>
+          <div class="price-suffix">+ Annual hosting SGD $29.99–$49.99</div>
+        </div>
+        <ul class="plan-features">
+          <li>Up to 5 pages</li>
+          <li>Photo gallery</li>
+          <li>Online booking integration</li>
+          <li>Google Business Profile</li>
+          <li>Speed optimisation</li>
+          <li>Delivered in 10–14 days</li>
+        </ul>
+        <button class="plan-cta" onclick="showPage('book')">Get Started</button>
+      </div>
+      <!-- Max -->
+      <div class="plan-card">
+        <div class="plan-tier">Max</div>
+        <div class="plan-name">Grow Your Business</div>
+        <div class="plan-tagline">For businesses serious about Google</div>
+        <div class="plan-price">
+          <span class="price-main"><span class="price-currency">SGD</span> 1,999</span>
+          <div class="price-suffix">+ Annual hosting SGD $29.99–$49.99</div>
+        </div>
+        <ul class="plan-features">
+          <li>Up to 10 pages</li>
+          <li>Full SEO + keyword research</li>
+          <li>Blog setup</li>
+          <li>WhatsApp chat widget</li>
+          <li>Google Analytics</li>
+          <li>1 month post-launch support</li>
+        </ul>
+        <button class="plan-cta" onclick="showPage('book')">Get Started</button>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:40px;">
+      <button class="btn-outline" onclick="showPage('services')">View Full Plan Details →</button>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <div class="section-eyebrow" style="color:var(--rose)">Start Today</div>
+    <h2 class="section-title">Your business deserves to be <em>found.</em></h2>
+    <p>Book a free, no-obligation consultation and let's talk about how we can build a website that actually works for you.</p>
+    <button class="btn-solid" onclick="showPage('book')">Book Your Free Consultation</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="footer-brand-name">EZ Web.</div>
+      <p class="footer-desc">Building professional websites for businesses without one — fast, affordable, and built to grow.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigation</div>
+      <ul class="footer-links">
+        <li><a onclick="showPage('home')">Home</a></li>
+        <li><a onclick="showPage('services')">Services</a></li>
+        <li><a onclick="showPage('about')">About</a></li>
+        <li><a onclick="showPage('contact')">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a>Website Design</a></li>
+        <li><a>SEO Optimisation</a></li>
+        <li><a>Domain & Security</a></li>
+        <li><a>Maintenance</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a onclick="showPage('contact')">Get in Touch</a></li>
+        <li><a onclick="showPage('book')">Book Consultation</a></li>
+        <li><a href="/cdn-cgi/l/email-protection#b7d2cdc0d2d599d4d8d9c3d6d4c3ded9d0f7d0dad6dedb99d4d8da"><span class="__cf_email__" data-cfemail="57322d20323579343839233634233e393017303a363e3b7934383a">[email&#160;protected]</span></a></li>
+        <li><a href="tel:+6592715055">+65 9271 5055</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 EZ Web. All rights reserved.</span>
+    <span class="footer-copy">Singapore · Built with care</span>
+  </div>
+</div>
+
+<!-- ══════════════════ SERVICES ══════════════════ -->
+<div class="page" id="page-services">
+  <div class="page-hero">
+    <div class="section-eyebrow">Our Plans</div>
+    <h1 class="section-title" style="font-size:52px">Three plans. <em>One goal.</em><br>Get your business online.</h1>
+    <p style="font-size:13px;color:var(--ink-muted);margin-top:20px;max-width:500px;line-height:1.8;font-weight:300">Every plan includes a professionally designed website, mobile responsiveness, and SSL security. Choose the level that fits where your business is right now.</p>
+  </div>
+
+  <div class="services-full">
+    <div class="plans-detailed">
+
+      <!-- STARTER -->
+      <div class="plan-row">
+        <div class="plan-row-top">
+          <div class="plan-row-left">
+            <div class="plan-tier">Plan 01 — Starter</div>
+            <div class="plan-name">Get Online</div>
+            <div class="plan-tagline">"Perfect for salons that just need a simple web presence."</div>
+            <div class="plan-price">
+              <span class="price-main"><span class="price-currency">SGD</span> 499</span>
+              <div class="price-suffix">+ Annual hosting $29.99–$49.99</div>
+            </div>
+          </div>
+          <div class="plan-row-right">
+            <div class="deliver-tag">Delivered in</div>
+            <div class="deliver-time">1–2 days</div>
+            <button class="plan-cta" onclick="showPage('book')">Get Started</button>
+          </div>
+        </div>
+        <div class="plan-row-features">
+          <ul>
+            <li>1-page website (landing page)</li>
+            <li>Business name, logo & brand colours</li>
+            <li>Services list</li>
+          </ul>
+          <ul>
+            <li>Contact form + phone number</li>
+            <li>Google Maps embed</li>
+            <li>Mobile responsive</li>
+          </ul>
+          <ul>
+            <li>Basic SEO setup (title, meta description)</li>
+            <li>1 round of revisions</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ADVANCED -->
+      <div class="plan-row highlight">
+        <div class="plan-row-top">
+          <div class="plan-row-left">
+            <div class="plan-tier">Plan 02 — Advanced · Most Popular</div>
+            <div class="plan-name">Look Professional</div>
+            <div class="plan-tagline">"For those ready to attract more customers online."</div>
+            <div class="plan-price">
+              <span class="price-main"><span class="price-currency">SGD</span> 999</span>
+              <div class="price-suffix">+ Annual hosting $29.99–$49.99</div>
+            </div>
+          </div>
+          <div class="plan-row-right">
+            <div class="deliver-tag">Delivered in</div>
+            <div class="deliver-time">10–14 days</div>
+            <button class="plan-cta" onclick="showPage('book')">Get Started</button>
+          </div>
+        </div>
+        <div class="plan-row-features">
+          <ul>
+            <li>Everything in Starter, plus:</li>
+            <li>Up to 5 pages (Home, Services, About, Gallery, Contact)</li>
+            <li>Photo gallery & work showcase</li>
+          </ul>
+          <ul>
+            <li>Online booking integration (Vagaro / Booksy / WhatsApp)</li>
+            <li>Google Business Profile setup</li>
+            <li>Social media links</li>
+          </ul>
+          <ul>
+            <li>Basic speed & performance optimisation</li>
+            <li>2 rounds of revisions</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- MAX -->
+      <div class="plan-row">
+        <div class="plan-row-top">
+          <div class="plan-row-left">
+            <div class="plan-tier">Plan 03 — Max</div>
+            <div class="plan-name">Grow Your Business</div>
+            <div class="plan-tagline">"For salons serious about standing out and getting found on Google."</div>
+            <div class="plan-price">
+              <span class="price-main"><span class="price-currency">SGD</span> 1,999</span>
+              <div class="price-suffix">+ Annual hosting $29.99–$49.99</div>
+            </div>
+          </div>
+          <div class="plan-row-right">
+            <div class="deliver-tag">Delivered in</div>
+            <div class="deliver-time">21 days</div>
+            <button class="plan-cta" onclick="showPage('book')">Get Started</button>
+          </div>
+        </div>
+        <div class="plan-row-features">
+          <ul>
+            <li>Everything in Advanced, plus:</li>
+            <li>Up to 10 pages</li>
+            <li>Full SEO optimisation (keyword research, on-page SEO)</li>
+            <li>Blog setup for ongoing SEO content</li>
+          </ul>
+          <ul>
+            <li>WhatsApp chat widget</li>
+            <li>Customer testimonials & reviews section</li>
+            <li>Promotional banners & offers section</li>
+          </ul>
+          <ul>
+            <li>Google Analytics setup</li>
+            <li>1 month post-launch support</li>
+            <li>3 rounds of revisions</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:80px; padding-top:80px; border-top:1px solid var(--border);">
+      <div class="section-eyebrow">Not sure which plan?</div>
+      <h3 style="font-family:var(--serif);font-size:32px;font-weight:300;color:var(--ink);margin-bottom:16px">Book a free consultation — <em>we'll advise you.</em></h3>
+      <p style="font-size:13px;color:var(--ink-muted);margin-bottom:36px;font-weight:300">No pressure. No commitment. Just a 30-minute call to understand your business and see what's right for you.</p>
+      <button class="btn-solid" onclick="showPage('book')">Book Free Consultation</button>
+    </div>
+  </div>
+
+  <footer>
+    <div>
+      <div class="footer-brand-name">EZ Web.</div>
+      <p class="footer-desc">Building professional websites for businesses without one.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigation</div>
+      <ul class="footer-links">
+        <li><a onclick="showPage('home')">Home</a></li>
+        <li><a onclick="showPage('services')">Services</a></li>
+        <li><a onclick="showPage('about')">About</a></li>
+        <li><a onclick="showPage('contact')">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="/cdn-cgi/l/email-protection#187d626f7d7a367b77766c797b6c71767f587f75797174367b7775"><span class="__cf_email__" data-cfemail="04617e7361662a676b6a706567706d6a63446369656d682a676b69">[email&#160;protected]</span></a></li>
+        <li><a href="tel:+6592715055">+65 9271 5055</a></li>
+      </ul>
+    </div>
+    <div></div>
+  </footer>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 EZ Web. All rights reserved.</span>
+  </div>
+</div>
+
+<!-- ══════════════════ ABOUT ══════════════════ -->
+<div class="page" id="page-about">
+  <div class="about-hero">
+    <div>
+      <div class="section-eyebrow">About EZ Web</div>
+      <h1 class="section-title" style="font-size:52px">We build websites that <em>work.</em></h1>
+      <p style="font-size:13px;color:var(--ink-muted);margin-top:24px;line-height:1.85;max-width:460px;font-weight:300">EZ Web was founded with one simple belief: every business deserves a professional online presence — not just the big ones. We specialise in helping small and medium businesses in Singapore get online quickly, affordably, and effectively.</p>
+      <div style="margin-top:48px;display:flex;gap:48px;">
+        <div>
+          <span style="font-family:var(--serif);font-size:36px;font-weight:300;color:var(--ink);display:block">Fast</span>
+          <span style="font-size:11.5px;color:var(--ink-muted);letter-spacing:0.06em;text-transform:uppercase">Delivery</span>
+        </div>
+        <div>
+          <span style="font-family:var(--serif);font-size:36px;font-weight:300;color:var(--ink);display:block">Local</span>
+          <span style="font-size:11.5px;color:var(--ink-muted);letter-spacing:0.06em;text-transform:uppercase">Singapore-based</span>
+        </div>
+        <div>
+          <span style="font-family:var(--serif);font-size:36px;font-weight:300;color:var(--ink);display:block">Full</span>
+          <span style="font-size:11.5px;color:var(--ink-muted);letter-spacing:0.06em;text-transform:uppercase">Service</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div style="background:var(--off);height:420px;position:relative;overflow:hidden;">
+        <div style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 40% 40%, rgba(200,164,160,0.4) 0%,transparent 70%),radial-gradient(ellipse 60% 60% at 70% 70%, rgba(74,122,122,0.25) 0%,transparent 60%),#f0ece6;"></div>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;">
+          <div style="font-family:var(--serif);font-size:80px;font-weight:300;color:rgba(74,122,122,0.3);line-height:1">EZ</div>
+          <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink-muted)">Web · Singapore</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-body">
+    <div class="about-value">
+      <div class="about-value-title">Our Mission</div>
+      <p class="about-value-text">To remove the barrier between great businesses and their online audience. Too many talented business owners have no web presence simply because it felt too complex or too expensive. We're changing that.</p>
+    </div>
+    <div class="about-value">
+      <div class="about-value-title">Our Approach</div>
+      <p class="about-value-text">We start with a consultation — free, no-pressure — to understand your business, your customers, and your goals. Then we design, build, and launch. No jargon. No confusion. Just results.</p>
+    </div>
+    <div class="about-value">
+      <div class="about-value-title">Built for Singapore</div>
+      <p class="about-value-text">We understand the local market. From hawkers to salons, clinics to consultancies — we've built sites for businesses of every kind across Singapore. We speak your language.</p>
+    </div>
+    <div class="about-value">
+      <div class="about-value-title">Long-Term Partnership</div>
+      <p class="about-value-text">We don't disappear after launch. Our Max plan includes a month of post-launch support, and we offer ongoing maintenance so your site stays secure, fast, and up to date.</p>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <div class="section-eyebrow" style="color:var(--rose)">Work With Us</div>
+    <h2 class="section-title">Ready to get your business <em>online?</em></h2>
+    <p>Join the businesses we've helped grow. Your free consultation is just one click away.</p>
+    <button class="btn-solid" onclick="showPage('book')">Book Free Consultation</button>
+  </div>
+
+  <footer>
+    <div>
+      <div class="footer-brand-name">EZ Web.</div>
+      <p class="footer-desc">Building professional websites for businesses without one.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigation</div>
+      <ul class="footer-links">
+        <li><a onclick="showPage('home')">Home</a></li>
+        <li><a onclick="showPage('services')">Services</a></li>
+        <li><a onclick="showPage('about')">About</a></li>
+        <li><a onclick="showPage('contact')">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="/cdn-cgi/l/email-protection#d5b0afa2b0b7fbb6babba1b4b6a1bcbbb295b2b8b4bcb9fbb6bab8"><span class="__cf_email__" data-cfemail="fb9e818c9e99d59894958f9a988f92959cbb9c969a9297d5989496">[email&#160;protected]</span></a></li>
+        <li><a href="tel:+6592715055">+65 9271 5055</a></li>
+      </ul>
+    </div>
+    <div></div>
+  </footer>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 EZ Web. All rights reserved.</span>
+  </div>
+</div>
+
+<!-- ══════════════════ BOOK CONSULTATION ══════════════════ -->
+<div class="page" id="page-book">
+  <div class="book-page">
+    <div class="book-left">
+      <div class="section-eyebrow">Free Consultation</div>
+      <h2 class="section-title">Tell us about your <em>business.</em></h2>
+      <p>Fill out the form and we'll get back to you within 24 hours to schedule a free 30-minute call. No commitment, no pressure — just a conversation.</p>
+      <div class="book-contact-info">
+        <p>Prefer to reach us directly?</p>
+        <a href="tel:+6592715055">+65 9271 5055</a>
+        <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#101;&#122;&#119;&#101;&#98;&#46;&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#105;&#110;&#103;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">ezweb.contacting&#64;gmail.com</a>
+      </div>
+    </div>
+
+    <div class="book-right">
+      <div id="bookForm">
+        <div class="form-section-title">About You</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" id="b-name" placeholder="Jane Tan" required>
+          </div>
+          <div class="form-group">
+            <label>Contact Number *</label>
+            <input type="tel" id="b-phone" placeholder="+65 9XXX XXXX" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" id="b-email" placeholder="jane@yourbusiness.com" required>
+        </div>
+
+        <div class="form-section-title">About Your Business</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Business Name *</label>
+            <input type="text" id="b-bizname" placeholder="Jane's Salon" required>
+          </div>
+          <div class="form-group">
+            <label>Industry / Type of Business *</label>
+            <input type="text" id="b-industry" placeholder="Hair Salon, F&B, Clinic…" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Current Website URL (if any)</label>
+          <input type="url" id="b-url" placeholder="https://yourbusiness.com">
+        </div>
+        <div class="form-group">
+          <label>Your Social Media (Instagram, Facebook, etc.)</label>
+          <input type="text" id="b-social" placeholder="@yourbusiness">
+        </div>
+        <div class="form-group">
+          <label>Describe Your Business</label>
+          <textarea id="b-desc" placeholder="Tell us what you do, who your customers are, and what makes you different…"></textarea>
+        </div>
+
+        <div class="form-section-title">Your Goals</div>
+        <div class="form-group">
+          <label>What do you want your website to achieve?</label>
+          <div class="checkbox-group">
+            <label class="checkbox-label"><input type="checkbox" value="attract"> Attract more customers</label>
+            <label class="checkbox-label"><input type="checkbox" value="bookings"> Take online bookings</label>
+            <label class="checkbox-label"><input type="checkbox" value="google"> Rank higher on Google</label>
+            <label class="checkbox-label"><input type="checkbox" value="credibility"> Look more professional</label>
+            <label class="checkbox-label"><input type="checkbox" value="showcase"> Showcase work/portfolio</label>
+            <label class="checkbox-label"><input type="checkbox" value="other"> Other</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Preferred Plan</label>
+          <select id="b-plan">
+            <option value="">— Not sure yet, advise me —</option>
+            <option value="starter">Starter — SGD $499 (1-page site)</option>
+            <option value="advanced">Advanced — SGD $999 (Up to 5 pages)</option>
+            <option value="max">Max — SGD $1,999 (Up to 10 pages + full SEO)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Consultation Time</label>
+          <input type="text" id="b-time" placeholder="e.g. Weekday mornings, Saturday afternoons…">
+        </div>
+        <div class="form-group">
+          <label>Anything else you'd like us to know?</label>
+          <textarea id="b-notes" placeholder="Budget constraints, deadlines, specific features…"></textarea>
+        </div>
+
+        <div class="form-submit">
+          <button class="submit-btn" onclick="submitBooking()">Submit — We'll Be in Touch Within 24 Hours</button>
+          <p style="font-size:11px;color:var(--ink-muted);margin-top:16px;line-height:1.6">By submitting this form, you agree to be contacted by EZ Web regarding your consultation request. Your details will not be shared with third parties.</p>
+        </div>
+      </div>
+
+      <div class="success-msg" id="bookSuccess">
+        <div class="success-icon">✓</div>
+        <h3>Thank you — we'll be in touch soon.</h3>
+        <p>Your consultation request has been received. Expect a reply from us at <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a9ccd3decccb87cac6c7ddc8caddc0c7cee9cec4c8c0c587cac6c4">[email&#160;protected]</a></strong> within 24 hours.</p>
+        <button class="btn-solid" style="margin-top:32px" onclick="showPage('home')">Back to Home</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CONTACT ══════════════════ -->
+<div class="page" id="page-contact">
+  <div class="contact-page">
+    <div class="contact-grid">
+      <div class="contact-left">
+        <div class="section-eyebrow">Get in Touch</div>
+        <h1 class="section-title" style="font-size:48px">Let's talk about your <em>business.</em></h1>
+        <p style="font-size:13px;color:var(--ink-muted);margin-top:24px;line-height:1.85;max-width:400px;font-weight:300">Whether you have a quick question or want to kick off your website project — we're here. Reach out any way that's convenient for you.</p>
+
+        <div style="margin-top:60px">
+          <div class="contact-item">
+            <div class="contact-item-label">Phone</div>
+            <div class="contact-item-value"><a href="tel:+6592715055">+65 9271 5055</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value"><a href="/cdn-cgi/l/email-protection#afcad5d8cacd81ccc0c1dbceccdbc6c1c8efc8c2cec6c381ccc0c2"><span class="__cf_email__" data-cfemail="3a5f404d5f58145955544e5b594e53545d7a5d575b535614595557">[email&#160;protected]</span></a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-label">Location</div>
+            <div class="contact-item-value">Singapore</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-label">Response Time</div>
+            <div class="contact-item-value">Within 24 hours</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <div id="contactFormWrap">
+          <div class="form-section-title">Send us a message</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" id="c-name" placeholder="Jane Tan">
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="c-email" placeholder="jane@business.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" id="c-subject" placeholder="Quick question about your plans…">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="c-msg" style="min-height:160px" placeholder="Tell us how we can help…"></textarea>
+          </div>
+          <button class="submit-btn" onclick="submitContact()">Send Message</button>
+        </div>
+        <div class="success-msg" id="contactSuccess">
+          <div class="success-icon">✓</div>
+          <h3>Message received.</h3>
+          <p>We'll get back to you within 24 hours at the email you provided.</p>
+          <button class="btn-solid" style="margin-top:32px" onclick="showPage('home')">Back to Home</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ LOGIN ══════════════════ -->
+<div class="page" id="page-login">
+  <div class="login-page">
+    <div class="login-card">
+      <div class="login-logo">EZ Web.</div>
+      <h2 class="login-title">Welcome back</h2>
+      <p class="login-sub">Sign in to your client portal</p>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="jane@yourbusiness.com">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="••••••••">
+      </div>
+      <div class="forgot-link">
+        <a href="#">Forgot password?</a>
+      </div>
+      <button class="submit-btn">Sign In</button>
+
+      <div class="login-divider"><span>or</span></div>
+
+      <div class="login-register">Don't have an account? <a onclick="showPage('book')">Book a consultation first →</a></div>
+
+      <div style="margin-top:32px;padding-top:24px;border-top:1px solid var(--border);text-align:center">
+        <p style="font-size:11.5px;color:var(--ink-muted);line-height:1.6">New to EZ Web? Start with a <a onclick="showPage('book')" style="color:var(--teal);cursor:pointer;text-decoration:none">free consultation</a> and we'll set up your portal once your project begins.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function submitBooking() {
+  const name = document.getElementById('b-name').value.trim();
+  const email = document.getElementById('b-email').value.trim();
+  const bizname = document.getElementById('b-bizname').value.trim();
+
+  if (!name || !email || !bizname) {
+    alert('Please fill in your name, email, and business name.');
+    return;
+  }
+
+  const goals = [...document.querySelectorAll('.checkbox-group input:checked')].map(c => c.value).join(', ');
+  const plan = document.getElementById('b-plan').value;
+  const phone = document.getElementById('b-phone').value;
+  const industry = document.getElementById('b-industry').value;
+  const url = document.getElementById('b-url').value;
+  const social = document.getElementById('b-social').value;
+  const desc = document.getElementById('b-desc').value;
+  const time = document.getElementById('b-time').value;
+  const notes = document.getElementById('b-notes').value;
+
+  const TARGET = 'ezweb.contacting' + '@' + 'gmail.com';
+
+  const formData = new FormData();
+  formData.append('_to', TARGET);
+  formData.append('_subject', 'Consultation Request — ' + bizname);
+  formData.append('_replyto', email);
+  formData.append('_captcha', 'false');
+  formData.append('Name', name);
+  formData.append('Email', email);
+  formData.append('Phone', phone);
+  formData.append('Business Name', bizname);
+  formData.append('Industry', industry);
+  formData.append('Current Website', url || 'None');
+  formData.append('Social Media', social || 'N/A');
+  formData.append('Business Description', desc);
+  formData.append('Goals', goals);
+  formData.append('Preferred Plan', plan || 'Not specified');
+  formData.append('Preferred Time', time);
+  formData.append('Additional Notes', notes);
+
+  fetch('https://formsubmit.co/' + TARGET, { method: 'POST', body: formData })
+    .then(function() {
+      document.getElementById('bookForm').style.display = 'none';
+      document.getElementById('bookSuccess').classList.add('show');
+    })
+    .catch(function() {
+      const body = 'Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone +
+        '\n\nBusiness: ' + bizname + '\nIndustry: ' + industry +
+        '\nWebsite: ' + (url || 'None') + '\nSocial: ' + (social || 'N/A') +
+        '\n\nDescription:\n' + desc +
+        '\n\nGoals: ' + goals +
+        '\nPlan: ' + (plan || 'Not specified') +
+        '\nPreferred Time: ' + time +
+        '\nNotes: ' + notes;
+      window.location.href = 'mailto:' + TARGET +
+        '?subject=' + encodeURIComponent('Consultation Request — ' + bizname) +
+        '&body=' + encodeURIComponent(body);
+      setTimeout(function() {
+        document.getElementById('bookForm').style.display = 'none';
+        document.getElementById('bookSuccess').classList.add('show');
+      }, 1500);
+    });
+}
+
+function submitContact() {
+  const name = document.getElementById('c-name').value.trim();
+  const email = document.getElementById('c-email').value.trim();
+  const subject = document.getElementById('c-subject').value.trim();
+  const msg = document.getElementById('c-msg').value.trim();
+
+  if (!name || !email || !msg) {
+    alert('Please fill in your name, email, and message.');
+    return;
+  }
+
+  const TARGET = 'ezweb.contacting' + '@' + 'gmail.com';
+
+  const formData = new FormData();
+  formData.append('_to', TARGET);
+  formData.append('_subject', subject || 'EZ Web Contact Form');
+  formData.append('_replyto', email);
+  formData.append('_captcha', 'false');
+  formData.append('Name', name);
+  formData.append('Email', email);
+  formData.append('Subject', subject);
+  formData.append('Message', msg);
+
+  fetch('https://formsubmit.co/' + TARGET, { method: 'POST', body: formData })
+    .then(function() {
+      document.getElementById('contactFormWrap').style.display = 'none';
+      document.getElementById('contactSuccess').classList.add('show');
+    })
+    .catch(function() {
+      const body = 'From: ' + name + '\nEmail: ' + email + '\n\n' + msg;
+      window.location.href = 'mailto:' + TARGET +
+        '?subject=' + encodeURIComponent(subject || 'EZ Web Contact Form') +
+        '&body=' + encodeURIComponent(body);
+      setTimeout(function() {
+        document.getElementById('contactFormWrap').style.display = 'none';
+        document.getElementById('contactSuccess').classList.add('show');
+      }, 1500);
+    });
+}
+
+const observer = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) { e.target.style.animationPlayState = 'running'; }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.feature-card, .plan-card, .stat-item').forEach(function(el) {
+  el.style.opacity = '0';
+  el.style.animation = 'fadeUp 0.6s ease forwards paused';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
